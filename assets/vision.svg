@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Vision">
+  <rect width="900" height="270" rx="16" fill="#f7f4ee"/>
+  <text x="48" y="54" fill="#a0522d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">VISION</text>
+  <g fill="#3d3a34" font-family="'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'Noto Serif JP', serif" font-size="18">
+    <text x="48" y="98">少し惜しいなら、もっとよくすればいい。</text>
+    <text x="48" y="134">はじまりは、いつも小さな「困った」から。</text>
+    <text x="48" y="170">役に立つことは、小さくていい。でも、確かでありたい。</text>
+    <text x="48" y="206">いつか忘れられるほど、あたりまえに暮らしに溶けこむまで。</text>
+    <text x="48" y="242">そのときまで、何度でも。</text>
+  </g>
+</svg>
