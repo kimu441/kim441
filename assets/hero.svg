@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Hi, I'm kim — ないなら、つくればいい。">
+  <rect width="900" height="300" rx="20" fill="#5b5bd6"/>
+  <circle cx="820" cy="40" r="150" fill="#ffffff" opacity="0.07"/>
+  <circle cx="760" cy="300" r="90" fill="#ffffff" opacity="0.05"/>
+  <text x="48" y="74" fill="#ffffff" fill-opacity="0.85" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">HI, I'M KIM</text>
+  <text x="48" y="150" fill="#ffffff" font-family="'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'Noto Serif JP', serif" font-size="46" font-weight="700">ないなら、つくればいい。</text>
+  <text x="48" y="210" fill="#ffffff" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="18">本業はサイバーセキュリティ。</text>
+  <text x="48" y="242" fill="#ffffff" font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="18">個人では、暮らしの小さな「困った」を解くwebアプリをつくっています。</text>
+</svg>

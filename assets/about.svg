@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Day job: サイバーセキュリティ / Side project: futari apps / Style: 作るのは人。支えるのはAI。">
+  <g font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', Inter, sans-serif">
+    <rect x="0" y="0" width="288" height="150" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="22" y="38" fill="#59636e" font-size="13" font-weight="700">Day job</text>
+    <text x="22" y="76" fill="#1f2328" font-size="20" font-weight="700">サイバーセキュリティ</text>
+    <text x="22" y="112" fill="#59636e" font-size="13">守る視点を、つくる側にも。</text>
+
+    <rect x="306" y="0" width="288" height="150" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="328" y="38" fill="#59636e" font-size="13" font-weight="700">Side project</text>
+    <text x="328" y="76" fill="#1f2328" font-size="20" font-weight="700">futari apps</text>
+    <text x="328" y="112" fill="#59636e" font-size="13">自作のwebアプリを11本公開中</text>
+
+    <rect x="612" y="0" width="288" height="150" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="634" y="38" fill="#59636e" font-size="13" font-weight="700">Style</text>
+    <text x="634" y="76" fill="#1f2328" font-size="17" font-weight="700">作るのは人。支えるのはAI。</text>
+    <text x="634" y="112" fill="#59636e" font-size="13">コードは自分で、設計とレビューは</text>
+    <text x="634" y="132" fill="#59636e" font-size="13">Claudeと</text>
+  </g>
+</svg>
